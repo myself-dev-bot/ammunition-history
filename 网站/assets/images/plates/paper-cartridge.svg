@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3c2c"/><stop offset="1" stop-color="#17120c"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/><rect x="28" y="28" width="1144" height="744" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<g stroke="#e2c98f" stroke-width="6" fill="none" stroke-linejoin="round"><path d="M 470 250 L 730 250 L 760 610 L 440 610 Z" fill="#e2c98f" fill-opacity=".12"/><path d="M 470 250 L 540 190 L 660 190 L 730 250" stroke-width="5"/><path d="M 455 470 H 745 M 450 520 H 750" stroke-width="3" opacity=".5"/><circle cx="600" cy="550" r="38" fill="#e2c98f" fill-opacity=".4"/><text x="600" y="680" text-anchor="middle" font-size="24" fill="#e2c98f" opacity=".8" font-family="monospace">纸壳 · 黑火药 · 铅弹</text></g>
+<text x="60" y="690" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="44" font-weight="700" fill="#fff">纸弹包</text>
+<text x="60" y="730" font-family="monospace" font-size="16" fill="#fff" opacity=".82">欧洲 · 17–18世纪 · 前装弹与火工品 · high</text>
+<text x="60" y="756" font-family="monospace" font-size="14" fill="#fff" opacity=".62">随枪而异（约 .69–.75） · 弹壳：纸壳 · 底火：燧石点火</text>
+<text x="1140" y="70" text-anchor="end" font-family="monospace" font-size="14" fill="#fff" opacity=".65">结构示意 · 非历史照片</text></svg>

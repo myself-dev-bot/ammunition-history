@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3c2c"/><stop offset="1" stop-color="#17120c"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/><rect x="28" y="28" width="1144" height="744" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<g stroke="#e2c98f" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M 280 360 Q 600 330 840 370 L 840 440 Q 600 400 280 430 Z" fill="#e2c98f" fill-opacity=".16"/><ellipse cx="840" cy="405" rx="22" ry="42" fill="#e2c98f" fill-opacity=".2"/><circle cx="940" cy="405" r="40" fill="#e2c98f" fill-opacity=".4"/><path d="M 360 360 V 300" stroke-width="5"/><circle cx="360" cy="288" r="10" fill="#e2c98f" fill-opacity=".6"/><text x="600" y="295" text-anchor="middle" font-size="24" fill="#e2c98f" opacity=".8" font-family="monospace">铜铳 · 火门 · 石/铁弹</text></g>
+<text x="60" y="690" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="44" font-weight="700" fill="#fff">元代铜火铳弹</text>
+<text x="60" y="730" font-family="monospace" font-size="16" fill="#fff" opacity=".82">中国 · 1332（元至顺三年） · 前装弹与火工品 · medium</text>
+<text x="60" y="756" font-family="monospace" font-size="14" fill="#fff" opacity=".62">约 10 cm（铳口，实物各异） · 弹壳：无弹壳（前装） · 底火：火门点火</text>
+<text x="1140" y="70" text-anchor="end" font-family="monospace" font-size="14" fill="#fff" opacity=".65">结构示意 · 非历史照片</text></svg>

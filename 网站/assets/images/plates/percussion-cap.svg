@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3c2c"/><stop offset="1" stop-color="#17120c"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/><rect x="28" y="28" width="1144" height="744" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<g stroke="#e2c98f" stroke-width="6" fill="none" stroke-linejoin="round"><path d="M 470 430 Q 600 300 730 430 L 730 530 Q 600 610 470 530 Z" fill="#e2c98f" fill-opacity=".15"/><path d="M 500 450 Q 600 365 700 450" stroke-width="3" opacity=".55"/><circle cx="600" cy="500" r="12" fill="#e2c98f" fill-opacity=".6"/><path d="M 600 210 V 350" stroke-width="8"/><path d="M 520 190 H 680" stroke-width="10"/><text x="600" y="680" text-anchor="middle" font-size="24" fill="#e2c98f" opacity=".8" font-family="monospace">铜帽 · 雷汞 · 击锤</text></g>
+<text x="60" y="690" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="44" font-weight="700" fill="#fff">雷汞火帽</text>
+<text x="60" y="730" font-family="monospace" font-size="16" fill="#fff" opacity=".82">欧洲 · 约1820s · 前装弹与火工品 · medium</text>
+<text x="60" y="756" font-family="monospace" font-size="14" fill="#fff" opacity=".62">通用（配火门/火帽座） · 弹壳：无（独立火帽） · 底火：雷汞火帽</text>
+<text x="1140" y="70" text-anchor="end" font-family="monospace" font-size="14" fill="#fff" opacity=".65">结构示意 · 非历史照片</text></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b4034"/><stop offset="1" stop-color="#10140e"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/><rect x="28" y="28" width="1144" height="744" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<g fill="none" stroke="#dec79a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M 277.5 340.0 L 672.5 340.0 L 727.5 357.0 L 727.5 423.0 L 672.5 440.0 L 277.5 440.0 Z" fill="#dec79a" fill-opacity=".22"/><path d="M 727.5 357.0 L 853.5 357.0 Q 902.5 378.4 902.5 390.0 Q 902.5 401.6 853.5 423.0 L 727.5 423.0 Z" fill="#dec79a" fill-opacity=".42"/><rect x="259.5" y="359.0" width="18" height="62.0" rx="3" fill="#dec79a" fill-opacity=".25"/><line x1="285.5" y1="362.0" x2="660.5" y2="362.0" stroke-width="2" opacity=".45"/><line x1="285.5" y1="418.0" x2="660.5" y2="418.0" stroke-width="2" opacity=".3"/></g><circle cx="281.5" cy="390.0" r="8" fill="#dec79a" fill-opacity=".55"/>
+<text x="60" y="690" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="44" font-weight="700" fill="#fff">6.8×51mm 通用弹</text>
+<text x="60" y="730" font-family="monospace" font-size="16" fill="#fff" opacity=".82">美国 · 2019–2022 · 步枪弹 · high</text>
+<text x="60" y="756" font-family="monospace" font-size="14" fill="#fff" opacity=".62">6.8×51mm · 弹壳：混合弹壳（不锈钢底+黄铜壳身） · 底火：中心发火</text>
+<text x="1140" y="70" text-anchor="end" font-family="monospace" font-size="14" fill="#fff" opacity=".65">结构示意 · 非历史照片</text></svg>

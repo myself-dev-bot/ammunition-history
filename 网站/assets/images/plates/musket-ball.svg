@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3c2c"/><stop offset="1" stop-color="#17120c"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/><rect x="28" y="28" width="1144" height="744" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<g stroke="#e2c98f" stroke-width="6" fill="none"><circle cx="600" cy="390" r="180" fill="#e2c98f" fill-opacity=".14"/><circle cx="600" cy="390" r="150" stroke-width="3" opacity=".4"/><ellipse cx="545" cy="330" rx="46" ry="26" fill="#fff" fill-opacity=".10" stroke="none"/><circle cx="300" cy="600" r="6" fill="#e2c98f"/><circle cx="336" cy="628" r="5" fill="#e2c98f"/><circle cx="372" cy="606" r="7" fill="#e2c98f"/><text x="600" y="625" text-anchor="middle" font-size="24" fill="#e2c98f" opacity=".8" font-family="monospace">球形铅弹 · 前装滑膛枪</text></g>
+<text x="60" y="690" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="44" font-weight="700" fill="#fff">前装铅弹</text>
+<text x="60" y="730" font-family="monospace" font-size="16" fill="#fff" opacity=".82">欧洲 · 15–17世纪 · 前装弹与火工品 · high</text>
+<text x="60" y="756" font-family="monospace" font-size="14" fill="#fff" opacity=".62">约 .60–.80（口径随枪而异） · 弹壳：无弹壳（前装） · 底火：火绳/燧石点火</text>
+<text x="1140" y="70" text-anchor="end" font-family="monospace" font-size="14" fill="#fff" opacity=".65">结构示意 · 非历史照片</text></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3c2c"/><stop offset="1" stop-color="#17120c"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/><rect x="28" y="28" width="1144" height="744" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<g stroke="#e2c98f" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="250" y="330" width="560" height="150" rx="26" fill="#e2c98f" fill-opacity=".12"/><path d="M 430 332 V 478 M 610 332 V 478" stroke-width="3" opacity=".55"/><path d="M 810 405 L 900 380 L 880 405 L 930 415 L 870 425 L 890 455 L 820 425" fill="#e2c98f" fill-opacity=".35"/><circle cx="760" cy="405" r="12" fill="#e2c98f" fill-opacity=".5"/><circle cx="790" cy="390" r="7" fill="#e2c98f" fill-opacity=".5"/><text x="600" y="300" text-anchor="middle" font-size="24" fill="#e2c98f" opacity=".8" font-family="monospace">竹筒 · 火药 · 子窠</text></g>
+<text x="60" y="690" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="44" font-weight="700" fill="#fff">子窠（突火枪）</text>
+<text x="60" y="730" font-family="monospace" font-size="16" fill="#fff" opacity=".82">中国 · 1259 · 前装弹与火工品 · medium</text>
+<text x="60" y="756" font-family="monospace" font-size="14" fill="#fff" opacity=".62">竹筒，口径不定 · 弹壳：无弹壳（竹/纸筒） · 底火：火绳/明火点火</text>
+<text x="1140" y="70" text-anchor="end" font-family="monospace" font-size="14" fill="#fff" opacity=".65">结构示意 · 非历史照片</text></svg>
